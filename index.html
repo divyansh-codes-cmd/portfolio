@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio website</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+   <div id="header">
+    <div class="container">
+        <nav>
+            <h1 class="logo"><span>D</span>ivyansh</h1>
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">My Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>Student of BCA</p>
+            <h1>Hi, i'am <span>Divyansh</span><br>From Basti, Uttar Pradesh</h1>
+            <div class="btn-body">
+            <div class="btn-containers">
+                <button id="emailBtn">📧 Email</button>
+                <button id="phoneBtn">📞 Phone</button>
+                <!-- <button id="githubBtn">💻 GitHub</button> -->
+                <button class="view-github" onclick="viewGithub()"><i class="fab fa-github"></i> View GitHub</button>
+                <button class="view-linkedin" onclick="viewLinkedin()"><i class="fab fa-linkedin"></i> View LinkedIn</button>
+            </div>
+            </div>
+      </div>
+        </div>
+    </div>
+</div>
+
+<!-- --------------about-------------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                 <img src="webpic.jpg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>Hi, I’m Divyansh, a final-year BCA student passionate about technology, problem-solving, and building real-world solutions.
+                    I am focused on pursuing a career in the IT sector, with a strong interest in Full Stack Web Development (HTML, CSS, JavaScript, React.js, Node.js, Express.js, and MySQL).
+                <br>
+                    Currently, I am working on projects that reflect my skills in front-end and back-end development, aiming to create professional-grade applications.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>   
+                    <p class="tab-links" onclick="opentab('experience')">Experience (Project)</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <!-- ---------skills------ -->
+                    <div class="skills-container">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">React</span>
+                        <span class="skill">Node.js</span>
+                        <span class="skill">Express.js</span>
+                         <span class="skill">MongoDB</span>
+                        <span class="skill">Tailwind CSS</span>
+                         <span class="skill">GitHub</span>
+                    </div>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Portfolio Website</span><br>
+                        Created a personal portfolio using HTML, CSS, and JavaScript to showcase skills, projects, and achievements.</li>
+                        <li><span>E-commerce website</span><br>
+                        Technologies: HTML, CSS, JavaScript<br>
+                        Integrated responsive design using CSS.</li>
+                    </ul>
+
+                </div>
+                <div class="tab-contents" id="education">
+                    <!-- --------education----------- -->
+                     <ul>
+                    <li><span>Bachelor of Computer Applications (BCA)</span></li>
+                    <li>Makhanlal Chaturvedi National University of Journalism and Communication, Bhopal, Madhya Pradesh, India</li>
+                    <li>Expected Graduation: July 2026</li>
+                    <li><span>Higher Secondary Certificate (HSC)</span></li>
+                    <li>Jinku Lal Treveni Ram Chaudhary Inter College, Kalwari Basti (Uttar Pradesh)</li>
+                    <li>March 2022 - April 2023</li>
+                     </ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ----------SERVICES----------- -->
+ <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>I create modern and responsive websites that are visually appealing and user-friendly.<br>
+                     My focus is on clean layouts, attractive colors, and smooth navigation, ensuring your website looks professional and leaves a lasting impression.</p>
+                <a href="https://www.geeksforgeeks.org/web-tech/web-technology/" target="_blank">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>UI/UX Design</h2>
+                <p>I design user interfaces (UI) that are simple, attractive, and easy to use. Along with that,<br>
+                    I focus on user experience (UX) to make sure your audience enjoys smooth navigation, quick access, and an engaging digital journey.</p>
+                <a href="https://www.freecodecamp.org/news/tag/ui-design/" target="_blank">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>App Design</h2>
+                <p>I design mobile and desktop applications with a perfect blend of UI and UX. My designs ensure your app not only looks great but also provides a seamless and intuitive user experience, making it stand out in the market.</p>
+                <a href="https://dribbble.com/" target="_blank">Learn more</a>
+            </div>
+        </div>
+    </div>
+ </div>
+<!-- ----------- Contact ------------ -->
+ <div id="contact">
+ <div class="contact-card">
+    <h2>Contact</h2>
+    <p>Let's build something great together.</p>
+    <div class="info">
+        <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:divyansh.teh@gmail.com">divyansh.teh@gmail.com</a>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:9628723171">9628723171</a>
+        </div>
+        <div class="info-item">
+            <i class="fa-brands fa-github"></i>
+            <!-- <i class="fas fa-g"></i> -->
+            <a href="https://github.com/divyansh-codes-cmd" target="_blank">github.com/divyansh-codes-cmd</a>
+        </div>
+    </div>
+    <div class="button">
+        <button class="say-hello" onclick="sayHello()">Say Hello</button>
+        <button class="view-resume" onclick="viewResume()">View Resume</button>
+        <button class="view-github" onclick="viewGithub()"><i class="fab fa-github"></i> View GitHub</button>
+    </div>
+    <footer>
+      <p>© 2025 Divyansh. All rights reserved.</p>
+    </footer>
+ </div>
+ </div>
+<script src="index.js"></script>
+</body>
+</html>
